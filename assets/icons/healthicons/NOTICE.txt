@@ -1,0 +1,37 @@
+Aviso sobre os icones Health Icons
+==================================
+
+Os SVGs desta pasta usam caminhos vetoriais do projeto Health Icons, mantido
+por Resolve to Save Lives.
+
+Repositorio-fonte:
+https://github.com/resolvetosavelives/healthicons
+
+Observacao sobre licenca:
+o README oficial do Health Icons informa que os icones estao em dominio
+publico por CC0. O codigo/repo/pacote do projeto Health Icons tambem possui
+licenca MIT.
+
+CC0:
+https://creativecommons.org/public-domain/cc0/
+
+Licenca MIT do repositorio-fonte:
+https://github.com/resolvetosavelives/healthicons/blob/main/LICENSE
+
+Icones usados neste REA:
+
+- figura-cuidados.svg
+  Icone-fonte: public/icons/svg/filled/devices/stethoscope.svg
+  Alteracao local: atributos do wrapper e cor de preenchimento.
+
+- figura-acesso.svg
+  Icone-fonte: public/icons/svg/filled/places/ambulatory_clinic.svg
+  Alteracao local: atributos do wrapper e cor de preenchimento.
+
+- figura-duvidas.svg
+  Icone-fonte: public/icons/svg/filled/symbols/contact_support.svg
+  Alteracao local: atributos do wrapper e cor de preenchimento.
+
+- figura-referencias.svg
+  Icone-fonte: public/icons/svg/filled/symbols/i_documents_accepted.svg
+  Alteracao local: atributos do wrapper e cor de preenchimento.
